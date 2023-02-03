@@ -10,6 +10,7 @@
 ## TODOS
 - [x] Read project documentation
 - [x] Add user stories to GitHub
+- [x] [Created Figma Team](https://www.figma.com/files/team/1203486290929845243)
 
 To Do for Week of Feb 10
 - [ ] Fix on framework: Django or Flask
