@@ -9,14 +9,28 @@
 - [x] James
 
 ## TODOS
-### From last week -- due till next meeting 
-- [ ] Start on Figma design
 
 ### Today
 - [x] Revanth/Nevil explain UML diagram 
 - [x] Push project starter code
    - [x] django project
    - [x] react frontend 
+- [x] Delegate role (backend/frontend) for each member
+   - Nevil - backend
+   - Revanth - backend
+   - Grace - frontend
+   - Sihan - frontend
+   - James - frontend
+
+### Backend (Nevil, Revanth) - February 20, 2023
+   - [ ] create models from UML (Django)
+   - [ ] initialize database (SQLite3)
+
+### Frontend (Sihan, Grace, James) - February 20, 2023
+   - [ ] start figma design
+     - [ ] low prototype 
+     - [ ] moodboard? 
+   - [ ] learn react 
 
 ## Live notes
 - Before working on the user story points, we would need to finish setting up all the necessary functions.
