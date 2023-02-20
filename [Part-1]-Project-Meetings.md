@@ -1,3 +1,26 @@
+# Meeting Minutes - February 20, 2023
+ Attendance
+- [x] Revanth
+- [x] Grace
+- [x] Nevil
+- [x] Sihan
+- [x] James
+
+## Live Notes
+
+- ask clarification with what the inbox is 
+- ask TA how data is stored in the data schema for the inbox
+
+backend
+- [ ] models
+- [ ] serializers 
+- [ ] APIs
+
+frontend
+- [ ] login page
+- [ ] home page with feed 
+- [ ] creating post element (card)
+- [ ] profile 
 
 # Meeting Minutes - February 9, 2023
 
