@@ -1,3 +1,38 @@
+# Demo March 6th, 2023. 
+
+## Live Notes
+
+### General 
+- make sure to follow proper branching procedures (feature branch names -> <- dev -> main) 
+- consider sub views? if worried about merge conflicts. 
+- admin approval -> django admin activate user can make users deactivated by default
+- work on promises and make promise wrappers 
+- can do multiple promises at once (e.g. GET author data and GET posts)
+- wrapper for the APIs
+- create dummy authors in the memory and say that its your authors too.
+
+in the useeffect make axios call wrap
+
+### UI 
+- look for color schemes in coolors.co
+- make logic that inner post do not render (we do proper embedding of posts).
+- wrap axios requests
+
+### contributions
+- finish stuff early, not at the end
+
+### backend
+- API documentation swagger good work! (TA) 
+- follow schema in the requirements.org for the APIs.
+- make sure data names is consistent throughout the APIs 
+- Test coverage in backend good job! (TA)
+- Think of some edge cases for tests
+
+create an api.js <-- wrapper 
+
+
+
+
 # Meeting Minutes - February 20, 2023
  Attendance
 - [x] Revanth
