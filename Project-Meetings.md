@@ -2,11 +2,44 @@
 
 ## Live Notes
 
+- make sure to follow specs
+
 ### General
 
-### UI
+- no titles 
+- missing values for a bunch of fields in the inbox
+- ** source and origin very crucial -- needs to be added; really important!!!**
+- ** need to add all fields for create post (ie. inbox)**
+- ** need requests to be remote; crucial for the presentations **
+- ** need image posts from other nodes**
+- ** !!! image posts**
+- ** !!! followers **
+- ** !!! likes, comments, posts, follows (accepting and following requests)**
+
+- love that connected to ourselves through heroku
+- lot of works the coming week
+- change dns to 8888 if blocked by firewall
+
+- keep everything going first before dms 
+
+### UI (frontend)
+- toggle for markdown
+- use a plugin for react for markdown
+- inside stream.jsx define another property like the one in props 
+call it filterfunction pass a javascript filter function  as a propoerty 
+- alternatively make parent component to call the axios call 
 
 ### Backend
+- backend is good
+
+### QnA
+- 
+
+### Presentations
+- presentation 5 mins (video backup) 
+- wants to see the real stuff (sending posts, interaction with people, have demo content ready)
+- nodes are already created
+- start thinking about how to configure in the podium
 
 ---
 # Demo March 6th, 2023. 
